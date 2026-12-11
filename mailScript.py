@@ -35,7 +35,7 @@ from pathlib import Path
 import openpyxl
 
 BASE = Path(__file__).resolve().parent
-EXCEL = BASE / "Entreprises_Rennes_30km_contacts_RH_SI_v8.xlsx"
+EXCEL = BASE / "Entreprises_Paris_petite_couronne_contacts_RH_SI_v1.xlsx"
 CV = BASE / "CV Noah Felten - Alternance Bachelor Cybersécurité.pdf"
 TEMPLATE = BASE / "message.txt"
 SENT_LOG = BASE / "sent_log.csv"
